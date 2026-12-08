@@ -1,0 +1,13 @@
+sample,model,n_galaxies,k,chi2,dof,chi2_nu,parameter,value
+six_udgs,MOND,6,0,615.663304,6,102.610551,,
+six_udgs,LCDM cosmological halo,6,0,483.206232,6,80.534372,f,28.7974
+six_udgs,HMG outer basin,6,1,17.569584,5,3.513917,s,inf
+six_udgs,LCDM best fit,6,1,9.103788,5,1.820758,f,0.0594574
+six_udgs,Newton,6,0,9.277778,6,1.546296,,
+six_udgs,HMG reciprocal basin,6,1,8.617301,5,1.723460,s,0.00975741
+above_newton,MOND,3,0,286.765813,3,95.588604,,
+above_newton,LCDM cosmological halo,3,0,224.765533,3,74.921844,f,29.6305
+above_newton,HMG outer basin,3,1,2.715775,2,1.357887,s,inf
+above_newton,LCDM best fit,3,1,1.538501,2,0.769251,f,0.655408
+above_newton,Newton,3,0,6.000000,3,2.000000,,
+above_newton,HMG reciprocal basin,3,1,1.539402,2,0.769701,s,0.0246151

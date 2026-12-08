@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or the tables derived here, cite both the paper and this archive."
+title: "Self-vicinity resolves gas-rich ultra-diffuse galaxies in modified gravity: reproducibility package"
+abstract: >-
+  Code and data that rebuild every table and figure of the paper from the
+  published sample of six isolated gas-rich ultra-diffuse galaxies. Newtonian
+  baryons, Milgromian dynamics, hyperconical modified gravity and a cold dark
+  matter halo are compared in the velocity-space chi-square of the outer
+  rotation-curve point, with both basins of the hyperconical vicinity-scale
+  factor fitted.
+type: software
+authors:
+  - family-names: Monjo
+    given-names: Robert
+    orcid: "https://orcid.org/0000-0003-3100-2394"
+license: MIT
+repository-code: "https://github.com/robertmonjo/udg_self_vicinity"
+version: 0.1.0
+keywords:
+  - ultra-diffuse galaxies
+  - modified gravity
+  - hyperconical gravity
+  - Milgromian dynamics
+  - dark matter

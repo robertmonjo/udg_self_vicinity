@@ -1,0 +1,5 @@
+sample,basin,s_best,chi2_min,limit_on,limit_95
+six_udgs,reciprocal,0.00975741,8.617301,1/s,43.814794
+six_udgs,outer,inf,17.569584,s,44.020190
+above_newton,reciprocal,0.0246151,1.539402,1/s,23.687255
+above_newton,outer,inf,2.715775,s,27.191885

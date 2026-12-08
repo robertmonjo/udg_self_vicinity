@@ -1,0 +1,18 @@
+# Six isolated gas-rich ultra-diffuse galaxies, one outer rotation-curve point each.
+# Source: Monjo (2026), MNRAS 549, 2136, Table 1, which compiles Mancera Pina et al. (2020),
+# MNRAS 495, 3636, and, for the outer speed of AGC 114905, Mancera Pina et al. (2022), MNRAS 512, 3230.
+# The v_obs intervals of AGC 122966 and AGC 219533 are those of Monjo (2026), +5/-6 and +6/-5 km/s;
+# Mancera Pina et al. (2019, 2020) give +6/-5 and +5/-6 km/s. The values of Monjo (2026) are kept so
+# that every result compares directly with that paper.
+# agc: Arecibo General Catalogue identifier
+# log10_mbar: baryonic mass, log10(M_bar / Msun), with M_gas = 1.33 M_HI
+# log10_mstar: stellar mass, log10(M_star / Msun)
+# r_sys_kpc: outermost radius of the rotation curve (kpc)
+# v_obs_kms, v_obs_err_plus_kms, v_obs_err_minus_kms: outer circular speed and its asymmetric 1-sigma interval (km/s)
+agc,log10_mbar,log10_mstar,r_sys_kpc,v_obs_kms,v_obs_err_plus_kms,v_obs_err_minus_kms
+114905,9.21,8.30,8.02,23,4,6
+122966,9.21,7.73,10.80,37,5,6
+219533,9.36,8.04,9.78,37,6,5
+248945,9.05,8.52,8.55,27,3,3
+334315,9.25,7.93,8.49,25,5,5
+749290,9.17,8.32,8.47,26,6,6

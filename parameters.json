@@ -1,0 +1,115 @@
+{
+  "cosmology": {
+    "H0": {
+      "value": 70.0,
+      "unit": "km s^-1 Mpc^-1",
+      "source": "Hubble constant of the LCDM comparison, h = 0.7, as in Monjo (2026), MNRAS 549, 2136; it sets the critical density that defines M_200c and the h-scaling of the concentration relation"
+    }
+  },
+  "hmg": {
+    "t0": {
+      "value": 13.797,
+      "unit": "Gyr",
+      "source": "Age of the Universe, Planck Collaboration (2020), A&A 641, A6, Table 2, baseline TT,TE,EE+lowE+lensing; in HMG H0 = 1/t0 sets the Hubble speed, the vacuum density and the amplitude 2cH0 of the acceleration"
+    }
+  },
+  "sample": {
+    "newton_speed_resolution": {
+      "value": 1.0,
+      "unit": "km s^-1",
+      "source": "Monjo (2026), MNRAS 549, 2136, Table 1, which tabulates v_N = (G M_bar / r_sys)^(1/2) to the nearest km/s; the rounded values enter Newton, HMG and LCDM"
+    }
+  },
+  "mond": {
+    "a0": {
+      "value": 1.2e-10,
+      "unit": "m s^-2",
+      "source": "McGaugh, Lelli & Schombert (2016), PRL 117, 201101: acceleration scale g_dagger of the radial acceleration relation"
+    }
+  },
+  "cdm": {
+    "overdensity": {
+      "value": 200.0,
+      "unit": "1",
+      "source": "halo mass M_200 and radius r_200 defined at 200 times the critical density, the definition of Dutton & Maccio (2014), MNRAS 441, 3359"
+    },
+    "concentration_intercept": {
+      "value": 0.905,
+      "unit": "1",
+      "source": "Dutton & Maccio (2014), MNRAS 441, 3359: NFW c_200 at z = 0, log10 c = a + b log10(M_200 / pivot), coefficient a"
+    },
+    "concentration_slope": {
+      "value": -0.101,
+      "unit": "1",
+      "source": "Dutton & Maccio (2014), MNRAS 441, 3359: NFW c_200 at z = 0, coefficient b"
+    },
+    "concentration_pivot_mass": {
+      "value": 1000000000000.0,
+      "unit": "h^-1 Msun",
+      "source": "Dutton & Maccio (2014), MNRAS 441, 3359: pivot mass of the concentration-mass relation"
+    },
+    "shmr_log10_m1": {
+      "value": 11.59,
+      "unit": "log10 Msun",
+      "source": "Moster, Naab & White (2013), MNRAS 428, 3121, Table 1: characteristic halo mass M_10 at z = 0"
+    },
+    "shmr_normalisation": {
+      "value": 0.0351,
+      "unit": "1",
+      "source": "Moster, Naab & White (2013), MNRAS 428, 3121, Table 1: normalisation N_10 at z = 0"
+    },
+    "shmr_beta": {
+      "value": 1.376,
+      "unit": "1",
+      "source": "Moster, Naab & White (2013), MNRAS 428, 3121, Table 1: low-mass slope beta_10 at z = 0"
+    },
+    "shmr_gamma": {
+      "value": 0.608,
+      "unit": "1",
+      "source": "Moster, Naab & White (2013), MNRAS 428, 3121, Table 1: high-mass slope gamma_10 at z = 0"
+    },
+    "halo_mass_search_range": {
+      "value": [
+        100000000.0,
+        1e+16
+      ],
+      "unit": "Msun",
+      "source": "bracket for inverting the stellar-to-halo mass relation; it contains the halo of any stellar mass between 1e4 and 1e12 Msun"
+    }
+  },
+  "statistics": {
+    "delta_chi2_one_sided_95": {
+      "value": 2.71,
+      "unit": "1",
+      "source": "one-sided 95 per cent limit on one parameter: chi-square quantile with one degree of freedom at probability 0.90, as in Monjo (2026), MNRAS 549, 2136, Sect. 4"
+    }
+  },
+  "numerics": {
+    "log10_s_range": {
+      "value": [
+        -6.0,
+        6.0
+      ],
+      "unit": "dex",
+      "source": "scan range of the vicinity-scale factor; at both ends the HMG velocities equal their limits (Newtonian for s -> 0, asymptotic for s -> infinity) to better than 1e-6 km/s"
+    },
+    "log10_f_range": {
+      "value": [
+        -4.0,
+        4.0
+      ],
+      "unit": "dex",
+      "source": "scan range of the halo-to-baryon mass ratio f; the f = 0 Newtonian point is added to the scan"
+    },
+    "points_per_decade": {
+      "value": 2000,
+      "unit": "dex^-1",
+      "source": "density of the logarithmic scans; each minimum and each limit is then refined by golden section or bisection between neighbouring nodes"
+    },
+    "refinement_tolerance": {
+      "value": 1e-10,
+      "unit": "dex",
+      "source": "convergence of the golden-section and bisection refinements in log10 of the parameter"
+    }
+  }
+}

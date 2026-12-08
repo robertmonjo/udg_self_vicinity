@@ -1,0 +1,3 @@
+# the fits use the standard library only; the figure needs these
+numpy>=1.24
+matplotlib>=3.7
